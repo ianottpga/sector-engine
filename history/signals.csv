@@ -25,3 +25,4 @@ date,score,label,confidence,top3,spy_close
 2026-12-03,-19.1,Neutral,14,"XLP,XLV,XLU",739.18
 2026-12-04,-31.3,Bearish,60,"XLP,XLV,XLU",728.08
 2026-12-07,-36.3,Bearish,69,"XLP,XLV,XLU",721.14
+2026-12-08,-32.0,Bearish,61,"XLP,XLV,XLY",724.36
