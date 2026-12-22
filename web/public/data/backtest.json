@@ -3,30 +3,30 @@
  "end": "2026-10-30",
  "months": 226,
  "bias": {
-  "hitRate21": 63.0,
-  "hitRate63": 68.8,
-  "directionalCalls": 189,
+  "hitRate21": 63.6,
+  "hitRate63": 69.4,
+  "directionalCalls": 187,
   "byLabel": [
    {
     "label": "Bullish",
-    "n": 144,
-    "avg21": 1.25,
-    "avg63": 3.6,
-    "pctUp63": 79.9
+    "n": 143,
+    "avg21": 1.31,
+    "avg63": 3.59,
+    "pctUp63": 80.3
    },
    {
     "label": "Neutral",
-    "n": 37,
-    "avg21": 1.26,
-    "avg63": 2.8,
-    "pctUp63": 71.4
+    "n": 39,
+    "avg21": 1.25,
+    "avg63": 3.24,
+    "pctUp63": 71.1
    },
    {
     "label": "Bearish",
-    "n": 45,
-    "avg21": 0.45,
-    "avg63": 2.52,
-    "pctUp63": 66.7
+    "n": 44,
+    "avg21": 0.26,
+    "avg63": 2.18,
+    "pctUp63": 65.9
    }
   ],
   "buckets": [
@@ -34,11 +34,11 @@
     "bucket": "below -40",
     "lo": -999,
     "hi": -40,
-    "n": 32,
-    "pctUp21": 59.4,
-    "pctUp63": 68.8,
-    "avg21": 0.44,
-    "avg63": 2.41
+    "n": 31,
+    "pctUp21": 58.1,
+    "pctUp63": 67.7,
+    "avg21": 0.13,
+    "avg63": 1.96
    },
    {
     "bucket": "-40 to -20",
@@ -47,1423 +47,1423 @@
     "n": 13,
     "pctUp21": 46.2,
     "pctUp63": 61.5,
-    "avg21": 0.49,
-    "avg63": 2.79
+    "avg21": 0.56,
+    "avg63": 2.7
    },
    {
     "bucket": "-20 to 0",
     "lo": -20,
     "hi": 0,
-    "n": 15,
-    "pctUp21": 66.7,
-    "pctUp63": 71.4,
-    "avg21": 0.78,
-    "avg63": 3.84
+    "n": 12,
+    "pctUp21": 75.0,
+    "pctUp63": 75.0,
+    "avg21": 1.76,
+    "avg63": 4.54
    },
    {
     "bucket": "0 to 20",
     "lo": 0,
     "hi": 20,
-    "n": 22,
-    "pctUp21": 81.8,
-    "pctUp63": 71.4,
-    "avg21": 1.59,
-    "avg63": 2.1
+    "n": 27,
+    "pctUp21": 74.1,
+    "pctUp63": 69.2,
+    "avg21": 1.02,
+    "avg63": 2.64
    },
    {
     "bucket": "20 to 40",
     "lo": 20,
     "hi": 40,
-    "n": 36,
-    "pctUp21": 72.2,
-    "pctUp63": 83.3,
-    "avg21": 1.54,
-    "avg63": 4.3
+    "n": 32,
+    "pctUp21": 75.0,
+    "pctUp63": 90.3,
+    "avg21": 1.64,
+    "avg63": 4.73
    },
    {
     "bucket": "40 and above",
     "lo": 40,
     "hi": 999,
-    "n": 108,
+    "n": 111,
     "pctUp21": 67.6,
-    "pctUp63": 78.7,
-    "avg21": 1.15,
-    "avg63": 3.37
+    "pctUp63": 77.5,
+    "avg21": 1.21,
+    "avg63": 3.28
    }
   ]
  },
  "sectors": {
   "top3AvgExcess21": -0.03,
-  "top3WinRate21": 49.1,
-  "topMinusBottom21": 0.09,
-  "cagrTop3": 12.05,
+  "top3WinRate21": 50.4,
+  "topMinusBottom21": 0.17,
+  "cagrTop3": 11.9,
   "cagrSpy": 12.38,
-  "cagrEqualWeight": 11.12
+  "cagrEqualWeight": 10.84
  },
  "equity": [
   {
    "date": "2008-01-31",
-   "top3": 0.9846,
+   "top3": 1.007,
    "spy": 0.9718,
-   "equalWeight": 0.9867
+   "equalWeight": 0.9884
   },
   {
    "date": "2008-02-29",
-   "top3": 1.0034,
+   "top3": 1.0262,
    "spy": 0.997,
-   "equalWeight": 1.0125
+   "equalWeight": 1.0212
   },
   {
    "date": "2008-03-31",
-   "top3": 1.0311,
+   "top3": 1.0545,
    "spy": 1.0507,
-   "equalWeight": 1.065
+   "equalWeight": 1.0789
   },
   {
    "date": "2008-04-30",
-   "top3": 1.0698,
+   "top3": 1.0941,
    "spy": 1.0666,
-   "equalWeight": 1.0912
+   "equalWeight": 1.1061
   },
   {
    "date": "2008-05-30",
-   "top3": 1.027,
+   "top3": 1.0503,
    "spy": 0.9775,
-   "equalWeight": 1.014
+   "equalWeight": 1.0239
   },
   {
    "date": "2008-06-30",
-   "top3": 0.9576,
+   "top3": 0.9793,
    "spy": 0.9817,
-   "equalWeight": 1.0126
+   "equalWeight": 1.0168
   },
   {
    "date": "2008-07-31",
-   "top3": 0.9678,
+   "top3": 0.9794,
    "spy": 0.9968,
-   "equalWeight": 1.0272
+   "equalWeight": 1.0305
   },
   {
    "date": "2008-08-29",
-   "top3": 0.9133,
+   "top3": 0.9092,
    "spy": 0.903,
-   "equalWeight": 0.9255
+   "equalWeight": 0.9254
   },
   {
    "date": "2008-09-30",
-   "top3": 0.7539,
+   "top3": 0.7065,
    "spy": 0.7246,
-   "equalWeight": 0.7326
+   "equalWeight": 0.7241
   },
   {
    "date": "2008-10-31",
-   "top3": 0.7202,
+   "top3": 0.6609,
    "spy": 0.6381,
-   "equalWeight": 0.6485
+   "equalWeight": 0.6385
   },
   {
    "date": "2008-11-28",
-   "top3": 0.7234,
+   "top3": 0.638,
    "spy": 0.6353,
-   "equalWeight": 0.645
+   "equalWeight": 0.6298
   },
   {
    "date": "2008-12-31",
-   "top3": 0.7036,
+   "top3": 0.5974,
    "spy": 0.5814,
-   "equalWeight": 0.5912
+   "equalWeight": 0.5711
   },
   {
    "date": "2009-01-30",
-   "top3": 0.5967,
+   "top3": 0.5026,
    "spy": 0.4918,
-   "equalWeight": 0.4956
+   "equalWeight": 0.4789
   },
   {
    "date": "2009-02-27",
-   "top3": 0.6348,
+   "top3": 0.5452,
    "spy": 0.5279,
-   "equalWeight": 0.5344
+   "equalWeight": 0.5177
   },
   {
    "date": "2009-03-31",
-   "top3": 0.7291,
+   "top3": 0.6261,
    "spy": 0.5803,
-   "equalWeight": 0.5924
+   "equalWeight": 0.5809
   },
   {
    "date": "2009-04-30",
-   "top3": 0.7978,
+   "top3": 0.6852,
    "spy": 0.6291,
-   "equalWeight": 0.6452
+   "equalWeight": 0.6338
   },
   {
    "date": "2009-05-29",
-   "top3": 0.7843,
+   "top3": 0.6736,
    "spy": 0.6338,
-   "equalWeight": 0.6486
+   "equalWeight": 0.635
   },
   {
    "date": "2009-06-30",
-   "top3": 0.8489,
-   "spy": 0.6801,
-   "equalWeight": 0.6983
+   "top3": 0.729,
+   "spy": 0.6802,
+   "equalWeight": 0.6843
   },
   {
    "date": "2009-07-31",
-   "top3": 0.8999,
+   "top3": 0.7702,
    "spy": 0.7053,
-   "equalWeight": 0.7226
+   "equalWeight": 0.7088
   },
   {
    "date": "2009-08-31",
-   "top3": 0.9357,
+   "top3": 0.8009,
    "spy": 0.7303,
-   "equalWeight": 0.7492
+   "equalWeight": 0.7376
   },
   {
    "date": "2009-09-30",
-   "top3": 0.9245,
+   "top3": 0.7913,
    "spy": 0.7376,
-   "equalWeight": 0.7538
+   "equalWeight": 0.7434
   },
   {
    "date": "2009-10-30",
-   "top3": 0.9668,
+   "top3": 0.8275,
    "spy": 0.7927,
-   "equalWeight": 0.8132
+   "equalWeight": 0.7988
   },
   {
    "date": "2009-11-30",
-   "top3": 1.0055,
+   "top3": 0.8606,
    "spy": 0.8157,
-   "equalWeight": 0.8405
+   "equalWeight": 0.8257
   },
   {
    "date": "2009-12-31",
-   "top3": 0.9666,
+   "top3": 0.8273,
    "spy": 0.808,
-   "equalWeight": 0.8335
+   "equalWeight": 0.8146
   },
   {
    "date": "2010-01-29",
-   "top3": 1.0159,
+   "top3": 0.8659,
    "spy": 0.8441,
-   "equalWeight": 0.8712
+   "equalWeight": 0.8543
   },
   {
    "date": "2010-02-26",
-   "top3": 1.108,
+   "top3": 0.9445,
    "spy": 0.898,
-   "equalWeight": 0.9242
+   "equalWeight": 0.9096
   },
   {
    "date": "2010-03-31",
-   "top3": 1.1509,
+   "top3": 0.981,
    "spy": 0.9119,
-   "equalWeight": 0.9395
+   "equalWeight": 0.9309
   },
   {
    "date": "2010-04-30",
-   "top3": 1.0332,
+   "top3": 0.8807,
    "spy": 0.8253,
-   "equalWeight": 0.8484
+   "equalWeight": 0.8381
   },
   {
    "date": "2010-05-28",
-   "top3": 0.9818,
+   "top3": 0.8369,
    "spy": 0.7901,
-   "equalWeight": 0.8127
+   "equalWeight": 0.7996
   },
   {
    "date": "2010-06-30",
-   "top3": 1.0295,
+   "top3": 0.8947,
    "spy": 0.8441,
-   "equalWeight": 0.8742
+   "equalWeight": 0.8663
   },
   {
    "date": "2010-07-30",
-   "top3": 1.0145,
+   "top3": 0.8816,
    "spy": 0.8061,
-   "equalWeight": 0.8403
+   "equalWeight": 0.8299
   },
   {
    "date": "2010-08-31",
-   "top3": 1.0709,
+   "top3": 0.9307,
    "spy": 0.8783,
-   "equalWeight": 0.9113
+   "equalWeight": 0.8994
   },
   {
    "date": "2010-09-30",
-   "top3": 1.123,
+   "top3": 0.9759,
    "spy": 0.9118,
-   "equalWeight": 0.9457
+   "equalWeight": 0.9351
   },
   {
    "date": "2010-10-29",
-   "top3": 1.1305,
+   "top3": 0.9824,
    "spy": 0.9118,
-   "equalWeight": 0.9468
+   "equalWeight": 0.9397
   },
   {
    "date": "2010-11-30",
-   "top3": 1.2089,
+   "top3": 1.0506,
    "spy": 0.9726,
-   "equalWeight": 1.0092
+   "equalWeight": 1.0038
   },
   {
    "date": "2010-12-31",
-   "top3": 1.276,
+   "top3": 1.1089,
    "spy": 1.0112,
-   "equalWeight": 1.0444
+   "equalWeight": 1.0402
   },
   {
    "date": "2011-01-31",
-   "top3": 1.303,
+   "top3": 1.1323,
    "spy": 1.031,
-   "equalWeight": 1.064
+   "equalWeight": 1.0588
   },
   {
    "date": "2011-02-28",
-   "top3": 1.2984,
+   "top3": 1.1283,
    "spy": 1.0255,
-   "equalWeight": 1.0623
+   "equalWeight": 1.0556
   },
   {
    "date": "2011-03-31",
-   "top3": 1.3137,
+   "top3": 1.1417,
    "spy": 1.0536,
-   "equalWeight": 1.0936
+   "equalWeight": 1.0807
   },
   {
    "date": "2011-04-29",
-   "top3": 1.305,
+   "top3": 1.1343,
    "spy": 1.0418,
-   "equalWeight": 1.0849
+   "equalWeight": 1.0676
   },
   {
    "date": "2011-05-31",
-   "top3": 1.2824,
+   "top3": 1.1162,
    "spy": 1.0145,
-   "equalWeight": 1.0607
+   "equalWeight": 1.0427
   },
   {
    "date": "2011-06-30",
-   "top3": 1.2476,
+   "top3": 1.1007,
    "spy": 0.99,
-   "equalWeight": 1.0333
+   "equalWeight": 1.0197
   },
   {
    "date": "2011-07-29",
-   "top3": 1.2293,
-   "spy": 0.9289,
-   "equalWeight": 0.9743
+   "top3": 1.0845,
+   "spy": 0.929,
+   "equalWeight": 0.9582
   },
   {
    "date": "2011-08-31",
-   "top3": 1.1983,
+   "top3": 1.0484,
    "spy": 0.8645,
-   "equalWeight": 0.8995
+   "equalWeight": 0.8808
   },
   {
    "date": "2011-09-30",
-   "top3": 1.2545,
+   "top3": 1.1132,
    "spy": 0.9588,
-   "equalWeight": 1.0008
+   "equalWeight": 0.9861
   },
   {
    "date": "2011-10-31",
-   "top3": 1.2496,
+   "top3": 1.1088,
    "spy": 0.9549,
-   "equalWeight": 1.0016
+   "equalWeight": 0.9858
   },
   {
    "date": "2011-11-30",
-   "top3": 1.2761,
+   "top3": 1.1323,
    "spy": 0.9649,
-   "equalWeight": 1.0107
+   "equalWeight": 0.9922
   },
   {
    "date": "2011-12-30",
-   "top3": 1.35,
+   "top3": 1.1979,
    "spy": 1.0185,
-   "equalWeight": 1.0633
+   "equalWeight": 1.0451
   },
   {
    "date": "2012-01-31",
-   "top3": 1.3909,
+   "top3": 1.2342,
    "spy": 1.0682,
-   "equalWeight": 1.1058
+   "equalWeight": 1.0899
   },
   {
    "date": "2012-02-29",
-   "top3": 1.4644,
+   "top3": 1.2994,
    "spy": 1.098,
-   "equalWeight": 1.1289
+   "equalWeight": 1.1106
   },
   {
    "date": "2012-03-30",
-   "top3": 1.4629,
+   "top3": 1.2981,
    "spy": 1.0975,
-   "equalWeight": 1.1318
+   "equalWeight": 1.1137
   },
   {
    "date": "2012-04-30",
-   "top3": 1.3596,
+   "top3": 1.2064,
    "spy": 1.0338,
-   "equalWeight": 1.0708
+   "equalWeight": 1.0505
   },
   {
    "date": "2012-05-31",
-   "top3": 1.4206,
+   "top3": 1.2454,
    "spy": 1.0758,
-   "equalWeight": 1.1145
+   "equalWeight": 1.0913
   },
   {
    "date": "2012-06-29",
-   "top3": 1.449,
+   "top3": 1.2608,
    "spy": 1.0885,
-   "equalWeight": 1.1288
+   "equalWeight": 1.1056
   },
   {
    "date": "2012-07-31",
-   "top3": 1.437,
-   "spy": 1.1185,
-   "equalWeight": 1.1499
+   "top3": 1.2644,
+   "spy": 1.1186,
+   "equalWeight": 1.1272
   },
   {
    "date": "2012-08-31",
-   "top3": 1.481,
+   "top3": 1.3031,
    "spy": 1.1511,
-   "equalWeight": 1.1826
+   "equalWeight": 1.1563
   },
   {
    "date": "2012-09-28",
-   "top3": 1.4732,
+   "top3": 1.2963,
    "spy": 1.1302,
-   "equalWeight": 1.1692
+   "equalWeight": 1.1419
   },
   {
    "date": "2012-10-31",
-   "top3": 1.487,
+   "top3": 1.3142,
    "spy": 1.1366,
-   "equalWeight": 1.1739
+   "equalWeight": 1.1464
   },
   {
    "date": "2012-11-30",
-   "top3": 1.5362,
+   "top3": 1.3738,
    "spy": 1.1761,
-   "equalWeight": 1.2149
+   "equalWeight": 1.1891
   },
   {
    "date": "2012-12-31",
-   "top3": 1.6168,
+   "top3": 1.4459,
    "spy": 1.2363,
-   "equalWeight": 1.2818
+   "equalWeight": 1.2515
   },
   {
    "date": "2013-01-31",
-   "top3": 1.6542,
+   "top3": 1.4793,
    "spy": 1.2629,
-   "equalWeight": 1.3074
+   "equalWeight": 1.2755
   },
   {
    "date": "2013-02-28",
-   "top3": 1.6918,
+   "top3": 1.5129,
    "spy": 1.3057,
-   "equalWeight": 1.3512
+   "equalWeight": 1.3132
   },
   {
    "date": "2013-03-28",
-   "top3": 1.7464,
+   "top3": 1.5713,
    "spy": 1.3276,
-   "equalWeight": 1.3763
+   "equalWeight": 1.3345
   },
   {
    "date": "2013-04-30",
-   "top3": 1.718,
+   "top3": 1.5458,
    "spy": 1.3787,
-   "equalWeight": 1.4149
+   "equalWeight": 1.3701
   },
   {
    "date": "2013-05-31",
-   "top3": 1.7163,
+   "top3": 1.5442,
    "spy": 1.3683,
-   "equalWeight": 1.4023
+   "equalWeight": 1.3568
   },
   {
    "date": "2013-06-28",
-   "top3": 1.8052,
+   "top3": 1.6243,
    "spy": 1.438,
-   "equalWeight": 1.4756
+   "equalWeight": 1.4245
   },
   {
    "date": "2013-07-31",
-   "top3": 1.752,
+   "top3": 1.5763,
    "spy": 1.3993,
-   "equalWeight": 1.4372
+   "equalWeight": 1.3884
   },
   {
    "date": "2013-08-30",
-   "top3": 1.8333,
+   "top3": 1.6495,
    "spy": 1.455,
-   "equalWeight": 1.4936
+   "equalWeight": 1.442
   },
   {
    "date": "2013-09-30",
-   "top3": 1.9252,
+   "top3": 1.7322,
    "spy": 1.5343,
-   "equalWeight": 1.5745
+   "equalWeight": 1.5203
   },
   {
    "date": "2013-10-31",
-   "top3": 1.9704,
+   "top3": 1.7729,
    "spy": 1.5757,
-   "equalWeight": 1.6059
+   "equalWeight": 1.5453
   },
   {
    "date": "2013-11-29",
-   "top3": 2.0279,
+   "top3": 1.8246,
    "spy": 1.6166,
-   "equalWeight": 1.6458
+   "equalWeight": 1.5871
   },
   {
    "date": "2013-12-31",
-   "top3": 1.9497,
+   "top3": 1.7543,
    "spy": 1.5596,
-   "equalWeight": 1.5941
+   "equalWeight": 1.5292
   },
   {
    "date": "2014-01-31",
-   "top3": 2.0487,
+   "top3": 1.8282,
    "spy": 1.6419,
-   "equalWeight": 1.6823
+   "equalWeight": 1.6102
   },
   {
    "date": "2014-02-28",
-   "top3": 2.0487,
+   "top3": 1.8563,
    "spy": 1.6555,
-   "equalWeight": 1.6993
+   "equalWeight": 1.6309
   },
   {
    "date": "2014-03-31",
-   "top3": 2.0616,
+   "top3": 1.877,
    "spy": 1.667,
-   "equalWeight": 1.72
+   "equalWeight": 1.6546
   },
   {
    "date": "2014-04-30",
-   "top3": 2.0781,
+   "top3": 1.892,
    "spy": 1.7057,
-   "equalWeight": 1.7549
+   "equalWeight": 1.6865
   },
   {
    "date": "2014-05-30",
-   "top3": 2.1274,
+   "top3": 1.937,
    "spy": 1.7409,
-   "equalWeight": 1.7942
+   "equalWeight": 1.7245
   },
   {
    "date": "2014-06-30",
-   "top3": 2.1062,
+   "top3": 1.9176,
    "spy": 1.7521,
-   "equalWeight": 1.7875
+   "equalWeight": 1.7123
   },
   {
    "date": "2014-07-31",
-   "top3": 2.1904,
+   "top3": 1.9773,
    "spy": 1.8212,
-   "equalWeight": 1.8602
+   "equalWeight": 1.7804
   },
   {
    "date": "2014-08-29",
-   "top3": 2.1868,
+   "top3": 1.9529,
    "spy": 1.7961,
-   "equalWeight": 1.8295
+   "equalWeight": 1.7464
   },
   {
    "date": "2014-09-30",
-   "top3": 2.2226,
+   "top3": 1.9733,
    "spy": 1.806,
-   "equalWeight": 1.8389
+   "equalWeight": 1.75
   },
   {
    "date": "2014-10-31",
-   "top3": 2.3088,
+   "top3": 2.0384,
    "spy": 1.8547,
-   "equalWeight": 1.8776
+   "equalWeight": 1.7819
   },
   {
    "date": "2014-11-28",
-   "top3": 2.2995,
+   "top3": 2.0702,
    "spy": 1.8685,
-   "equalWeight": 1.8996
+   "equalWeight": 1.8063
   },
   {
    "date": "2014-12-31",
-   "top3": 2.2627,
+   "top3": 2.037,
    "spy": 1.8356,
-   "equalWeight": 1.8786
+   "equalWeight": 1.7796
   },
   {
    "date": "2015-01-30",
-   "top3": 2.267,
+   "top3": 2.0767,
    "spy": 1.943,
-   "equalWeight": 1.9674
+   "equalWeight": 1.8647
   },
   {
    "date": "2015-02-27",
-   "top3": 2.2184,
+   "top3": 2.0322,
    "spy": 1.9294,
-   "equalWeight": 1.9497
+   "equalWeight": 1.8402
   },
   {
    "date": "2015-03-31",
-   "top3": 2.2043,
+   "top3": 2.0712,
    "spy": 1.9483,
-   "equalWeight": 1.9717
+   "equalWeight": 1.866
   },
   {
    "date": "2015-04-30",
-   "top3": 2.1832,
+   "top3": 2.0513,
    "spy": 1.9774,
-   "equalWeight": 1.9894
+   "equalWeight": 1.8734
   },
   {
    "date": "2015-05-29",
-   "top3": 2.1412,
+   "top3": 2.0176,
    "spy": 1.9332,
-   "equalWeight": 1.9359
+   "equalWeight": 1.8185
   },
   {
    "date": "2015-06-30",
-   "top3": 2.2173,
+   "top3": 2.0949,
    "spy": 1.9799,
-   "equalWeight": 1.9668
+   "equalWeight": 1.8458
   },
   {
    "date": "2015-07-31",
-   "top3": 2.0661,
+   "top3": 1.9583,
    "spy": 1.8592,
-   "equalWeight": 1.8536
+   "equalWeight": 1.7446
   },
   {
    "date": "2015-08-31",
-   "top3": 2.0848,
+   "top3": 1.9761,
    "spy": 1.8117,
-   "equalWeight": 1.8042
+   "equalWeight": 1.7047
   },
   {
    "date": "2015-09-30",
-   "top3": 2.198,
+   "top3": 2.0834,
    "spy": 1.9744,
-   "equalWeight": 1.9573
+   "equalWeight": 1.8496
   },
   {
    "date": "2015-10-30",
-   "top3": 2.2213,
+   "top3": 2.1054,
    "spy": 2.0005,
-   "equalWeight": 1.9774
+   "equalWeight": 1.8679
   },
   {
    "date": "2015-11-30",
-   "top3": 2.1887,
+   "top3": 2.0745,
    "spy": 1.9858,
-   "equalWeight": 1.9549
+   "equalWeight": 1.8378
   },
   {
    "date": "2015-12-31",
-   "top3": 2.0835,
+   "top3": 1.9825,
    "spy": 1.8522,
-   "equalWeight": 1.8392
+   "equalWeight": 1.7359
   },
   {
    "date": "2016-01-29",
-   "top3": 2.1183,
+   "top3": 2.0156,
    "spy": 1.8942,
-   "equalWeight": 1.894
+   "equalWeight": 1.7899
   },
   {
    "date": "2016-02-29",
-   "top3": 2.2586,
+   "top3": 2.149,
    "spy": 2.0265,
-   "equalWeight": 2.036
+   "equalWeight": 1.933
   },
   {
    "date": "2016-03-31",
-   "top3": 2.2113,
+   "top3": 2.1041,
    "spy": 2.0345,
-   "equalWeight": 2.058
+   "equalWeight": 1.9498
   },
   {
    "date": "2016-04-29",
-   "top3": 2.1988,
+   "top3": 2.0922,
    "spy": 2.0691,
-   "equalWeight": 2.0812
+   "equalWeight": 1.9694
   },
   {
    "date": "2016-05-31",
-   "top3": 2.1607,
+   "top3": 2.0559,
    "spy": 2.0484,
-   "equalWeight": 2.0873
+   "equalWeight": 1.9759
   },
   {
    "date": "2016-06-30",
-   "top3": 2.1495,
+   "top3": 2.0453,
    "spy": 2.1213,
-   "equalWeight": 2.1426
+   "equalWeight": 2.022
   },
   {
    "date": "2016-07-29",
-   "top3": 2.117,
+   "top3": 1.9986,
    "spy": 2.1334,
-   "equalWeight": 2.1409
+   "equalWeight": 2.026
   },
   {
    "date": "2016-08-31",
-   "top3": 2.1134,
+   "top3": 1.9952,
    "spy": 2.1336,
-   "equalWeight": 2.1382
+   "equalWeight": 2.0243
   },
   {
    "date": "2016-09-30",
-   "top3": 2.0741,
+   "top3": 1.9581,
    "spy": 2.0966,
-   "equalWeight": 2.0958
+   "equalWeight": 1.9945
   },
   {
    "date": "2016-10-31",
-   "top3": 2.2308,
+   "top3": 2.106,
    "spy": 2.1738,
-   "equalWeight": 2.1645
+   "equalWeight": 2.0626
   },
   {
    "date": "2016-11-30",
-   "top3": 2.2739,
+   "top3": 2.1467,
    "spy": 2.2179,
-   "equalWeight": 2.2104
+   "equalWeight": 2.1096
   },
   {
    "date": "2016-12-30",
-   "top3": 2.2598,
-   "spy": 2.2584,
-   "equalWeight": 2.2412
+   "top3": 2.1334,
+   "spy": 2.2585,
+   "equalWeight": 2.1348
   },
   {
    "date": "2017-01-31",
-   "top3": 2.3544,
+   "top3": 2.2227,
    "spy": 2.3651,
-   "equalWeight": 2.3331
+   "equalWeight": 2.2153
   },
   {
    "date": "2017-02-28",
-   "top3": 2.3472,
+   "top3": 2.2159,
    "spy": 2.366,
-   "equalWeight": 2.3276
+   "equalWeight": 2.2101
   },
   {
    "date": "2017-03-31",
-   "top3": 2.4074,
+   "top3": 2.2686,
    "spy": 2.3964,
-   "equalWeight": 2.3473
+   "equalWeight": 2.2258
   },
   {
    "date": "2017-04-28",
-   "top3": 2.4501,
+   "top3": 2.3334,
    "spy": 2.4308,
-   "equalWeight": 2.3706
+   "equalWeight": 2.2495
   },
   {
    "date": "2017-05-31",
-   "top3": 2.3924,
+   "top3": 2.2785,
    "spy": 2.4418,
-   "equalWeight": 2.3826
+   "equalWeight": 2.2503
   },
   {
    "date": "2017-06-30",
-   "top3": 2.4165,
+   "top3": 2.3093,
    "spy": 2.4975,
-   "equalWeight": 2.4293
+   "equalWeight": 2.2978
   },
   {
    "date": "2017-07-31",
-   "top3": 2.4088,
+   "top3": 2.3329,
    "spy": 2.4781,
-   "equalWeight": 2.4081
+   "equalWeight": 2.2768
   },
   {
    "date": "2017-08-31",
-   "top3": 2.4183,
+   "top3": 2.3739,
    "spy": 2.539,
-   "equalWeight": 2.4674
+   "equalWeight": 2.3341
   },
   {
    "date": "2017-09-29",
-   "top3": 2.4867,
+   "top3": 2.4411,
    "spy": 2.5948,
-   "equalWeight": 2.5072
+   "equalWeight": 2.3774
   },
   {
    "date": "2017-10-31",
-   "top3": 2.535,
+   "top3": 2.4885,
    "spy": 2.6741,
-   "equalWeight": 2.5846
+   "equalWeight": 2.4513
   },
   {
    "date": "2017-11-30",
-   "top3": 2.6334,
+   "top3": 2.585,
    "spy": 2.7259,
-   "equalWeight": 2.6241
+   "equalWeight": 2.4914
   },
   {
    "date": "2017-12-29",
-   "top3": 2.8338,
+   "top3": 2.7818,
    "spy": 2.8795,
-   "equalWeight": 2.7263
+   "equalWeight": 2.5811
   },
   {
    "date": "2018-01-31",
-   "top3": 2.6963,
+   "top3": 2.6468,
    "spy": 2.7486,
-   "equalWeight": 2.5726
+   "equalWeight": 2.4339
   },
   {
    "date": "2018-02-28",
-   "top3": 2.604,
+   "top3": 2.5562,
    "spy": 2.6732,
-   "equalWeight": 2.5428
+   "equalWeight": 2.4104
   },
   {
    "date": "2018-03-29",
-   "top3": 2.6429,
+   "top3": 2.5944,
    "spy": 2.687,
-   "equalWeight": 2.561
+   "equalWeight": 2.4268
   },
   {
    "date": "2018-04-30",
-   "top3": 2.6869,
+   "top3": 2.6376,
    "spy": 2.7693,
-   "equalWeight": 2.6199
+   "equalWeight": 2.4853
   },
   {
    "date": "2018-05-31",
-   "top3": 2.7296,
+   "top3": 2.6795,
    "spy": 2.7853,
-   "equalWeight": 2.6528
+   "equalWeight": 2.5154
   },
   {
    "date": "2018-06-29",
-   "top3": 2.7791,
+   "top3": 2.7281,
    "spy": 2.8884,
-   "equalWeight": 2.7428
+   "equalWeight": 2.592
   },
   {
    "date": "2018-07-31",
-   "top3": 2.8773,
-   "spy": 2.9926,
-   "equalWeight": 2.8058
+   "top3": 2.791,
+   "spy": 2.9927,
+   "equalWeight": 2.6454
   },
   {
    "date": "2018-08-31",
-   "top3": 2.9018,
+   "top3": 2.7493,
    "spy": 3.0191,
-   "equalWeight": 2.8224
+   "equalWeight": 2.6529
   },
   {
    "date": "2018-09-28",
-   "top3": 2.5888,
+   "top3": 2.41,
    "spy": 2.7402,
-   "equalWeight": 2.5984
+   "equalWeight": 2.4422
   },
   {
    "date": "2018-10-31",
-   "top3": 2.7087,
+   "top3": 2.5008,
    "spy": 2.791,
-   "equalWeight": 2.6606
+   "equalWeight": 2.4868
   },
   {
    "date": "2018-11-30",
-   "top3": 2.4543,
+   "top3": 2.295,
    "spy": 2.4871,
-   "equalWeight": 2.3854
+   "equalWeight": 2.2351
   },
   {
    "date": "2018-12-31",
-   "top3": 2.6127,
+   "top3": 2.4431,
    "spy": 2.6863,
-   "equalWeight": 2.5803
+   "equalWeight": 2.4252
   },
   {
    "date": "2019-01-31",
-   "top3": 2.681,
+   "top3": 2.507,
    "spy": 2.7805,
-   "equalWeight": 2.6603
+   "equalWeight": 2.5051
   },
   {
    "date": "2019-02-28",
-   "top3": 2.7576,
+   "top3": 2.5786,
    "spy": 2.8308,
-   "equalWeight": 2.7139
+   "equalWeight": 2.5595
   },
   {
    "date": "2019-03-29",
-   "top3": 2.8615,
+   "top3": 2.6757,
    "spy": 2.9465,
-   "equalWeight": 2.8024
+   "equalWeight": 2.6582
   },
   {
    "date": "2019-04-30",
-   "top3": 2.6901,
+   "top3": 2.5155,
    "spy": 2.7963,
-   "equalWeight": 2.6716
+   "equalWeight": 2.5258
   },
   {
    "date": "2019-05-31",
-   "top3": 2.7817,
+   "top3": 2.6011,
    "spy": 3.018,
-   "equalWeight": 2.8665
+   "equalWeight": 2.7105
   },
   {
    "date": "2019-06-28",
-   "top3": 2.8673,
+   "top3": 2.6811,
    "spy": 3.0975,
-   "equalWeight": 2.9248
+   "equalWeight": 2.7729
   },
   {
    "date": "2019-07-31",
-   "top3": 2.9206,
+   "top3": 2.731,
    "spy": 3.047,
-   "equalWeight": 2.8912
+   "equalWeight": 2.7398
   },
   {
    "date": "2019-08-30",
-   "top3": 2.9424,
+   "top3": 2.7514,
    "spy": 3.0693,
-   "equalWeight": 2.9174
+   "equalWeight": 2.77
   },
   {
    "date": "2019-09-30",
-   "top3": 2.9098,
+   "top3": 2.7209,
    "spy": 3.136,
-   "equalWeight": 2.951
+   "equalWeight": 2.7922
   },
   {
    "date": "2019-10-31",
-   "top3": 2.9655,
+   "top3": 2.773,
    "spy": 3.2219,
-   "equalWeight": 2.9999
+   "equalWeight": 2.8304
   },
   {
    "date": "2019-11-29",
-   "top3": 3.0684,
+   "top3": 2.8352,
    "spy": 3.3155,
-   "equalWeight": 3.0843
+   "equalWeight": 2.9082
   },
   {
    "date": "2019-12-31",
-   "top3": 3.0546,
+   "top3": 2.8527,
    "spy": 3.3141,
-   "equalWeight": 3.0563
+   "equalWeight": 2.8869
   },
   {
    "date": "2020-01-31",
-   "top3": 2.8797,
+   "top3": 2.6893,
    "spy": 3.0928,
-   "equalWeight": 2.8507
+   "equalWeight": 2.6867
   },
   {
    "date": "2020-02-28",
-   "top3": 2.6351,
+   "top3": 2.4608,
    "spy": 2.7475,
-   "equalWeight": 2.4812
+   "equalWeight": 2.313
   },
   {
    "date": "2020-03-31",
-   "top3": 2.8361,
+   "top3": 2.658,
    "spy": 3.0964,
-   "equalWeight": 2.8033
+   "equalWeight": 2.6142
   },
   {
    "date": "2020-04-30",
-   "top3": 2.9961,
+   "top3": 2.8647,
    "spy": 3.2571,
-   "equalWeight": 2.9526
+   "equalWeight": 2.7613
   },
   {
    "date": "2020-05-29",
-   "top3": 3.0237,
+   "top3": 2.9217,
    "spy": 3.2729,
-   "equalWeight": 2.9328
+   "equalWeight": 2.7523
   },
   {
    "date": "2020-06-30",
-   "top3": 3.1934,
+   "top3": 3.0857,
    "spy": 3.4385,
-   "equalWeight": 3.0719
+   "equalWeight": 2.8792
   },
   {
    "date": "2020-07-31",
-   "top3": 3.4679,
+   "top3": 3.351,
    "spy": 3.6785,
-   "equalWeight": 3.214
+   "equalWeight": 3.0182
   },
   {
    "date": "2020-08-31",
-   "top3": 3.3165,
+   "top3": 3.2047,
    "spy": 3.5407,
-   "equalWeight": 3.1112
+   "equalWeight": 2.9186
   },
   {
    "date": "2020-09-30",
-   "top3": 3.2884,
+   "top3": 3.1775,
    "spy": 3.4888,
-   "equalWeight": 3.076
+   "equalWeight": 2.8927
   },
   {
    "date": "2020-10-30",
-   "top3": 3.6257,
+   "top3": 3.5035,
    "spy": 3.9106,
-   "equalWeight": 3.4664
+   "equalWeight": 3.271
   },
   {
    "date": "2020-11-30",
-   "top3": 3.718,
+   "top3": 3.5926,
    "spy": 4.035,
-   "equalWeight": 3.5494
+   "equalWeight": 3.3482
   },
   {
    "date": "2020-12-31",
-   "top3": 3.8115,
+   "top3": 3.683,
    "spy": 4.1178,
-   "equalWeight": 3.6104
+   "equalWeight": 3.4046
   },
   {
    "date": "2021-01-29",
-   "top3": 4.3527,
+   "top3": 4.206,
    "spy": 4.3011,
-   "equalWeight": 3.8207
+   "equalWeight": 3.6265
   },
   {
    "date": "2021-02-26",
-   "top3": 4.5373,
+   "top3": 4.3843,
    "spy": 4.4901,
-   "equalWeight": 4.0538
+   "equalWeight": 3.8526
   },
   {
    "date": "2021-03-31",
-   "top3": 4.6991,
+   "top3": 4.5407,
    "spy": 4.7276,
-   "equalWeight": 4.2471
+   "equalWeight": 4.0395
   },
   {
    "date": "2021-04-30",
-   "top3": 4.9923,
+   "top3": 4.824,
    "spy": 4.7545,
-   "equalWeight": 4.3353
+   "equalWeight": 4.131
   },
   {
    "date": "2021-05-28",
-   "top3": 4.9086,
+   "top3": 4.7431,
    "spy": 4.857,
-   "equalWeight": 4.3646
+   "equalWeight": 4.152
   },
   {
    "date": "2021-06-30",
-   "top3": 5.0768,
+   "top3": 4.9056,
    "spy": 4.9756,
-   "equalWeight": 4.4321
+   "equalWeight": 4.2022
   },
   {
    "date": "2021-07-30",
-   "top3": 5.225,
+   "top3": 5.0663,
    "spy": 5.1313,
-   "equalWeight": 4.5377
+   "equalWeight": 4.302
   },
   {
    "date": "2021-08-31",
-   "top3": 4.9179,
+   "top3": 4.7561,
    "spy": 4.8921,
-   "equalWeight": 4.3626
+   "equalWeight": 4.1431
   },
   {
    "date": "2021-09-30",
-   "top3": 5.4047,
+   "top3": 5.2269,
    "spy": 5.2354,
-   "equalWeight": 4.6539
+   "equalWeight": 4.4262
   },
   {
    "date": "2021-10-29",
-   "top3": 5.2409,
+   "top3": 5.0685,
    "spy": 5.1933,
-   "equalWeight": 4.5613
+   "equalWeight": 4.3429
   },
   {
    "date": "2021-11-30",
-   "top3": 5.3609,
+   "top3": 5.1845,
    "spy": 5.4472,
-   "equalWeight": 4.8338
+   "equalWeight": 4.5871
   },
   {
    "date": "2021-12-31",
-   "top3": 4.9818,
+   "top3": 4.8179,
    "spy": 5.1948,
-   "equalWeight": 4.7198
+   "equalWeight": 4.4984
   },
   {
    "date": "2022-01-31",
-   "top3": 5.1163,
+   "top3": 4.948,
    "spy": 5.056,
-   "equalWeight": 4.653
+   "equalWeight": 4.4285
   },
   {
    "date": "2022-02-28",
-   "top3": 5.4758,
+   "top3": 5.2957,
    "spy": 5.3612,
-   "equalWeight": 4.9541
+   "equalWeight": 4.7146
   },
   {
    "date": "2022-03-31",
-   "top3": 5.3949,
+   "top3": 5.2174,
    "spy": 4.9201,
-   "equalWeight": 4.6422
+   "equalWeight": 4.414
   },
   {
    "date": "2022-04-29",
-   "top3": 5.6873,
+   "top3": 5.5002,
    "spy": 4.9312,
-   "equalWeight": 4.6938
+   "equalWeight": 4.4613
   },
   {
    "date": "2022-05-31",
-   "top3": 5.0082,
+   "top3": 4.8434,
    "spy": 4.5246,
-   "equalWeight": 4.286
+   "equalWeight": 4.0467
   },
   {
    "date": "2022-06-30",
-   "top3": 5.2173,
+   "top3": 5.1251,
    "spy": 4.9266,
-   "equalWeight": 4.6158
+   "equalWeight": 4.3791
   },
   {
    "date": "2022-07-29",
-   "top3": 5.3152,
+   "top3": 5.2213,
    "spy": 4.8147,
-   "equalWeight": 4.5726
+   "equalWeight": 4.3539
   },
   {
    "date": "2022-08-31",
-   "top3": 4.8259,
+   "top3": 4.7405,
    "spy": 4.3696,
-   "equalWeight": 4.1403
+   "equalWeight": 3.9122
   },
   {
    "date": "2022-09-30",
-   "top3": 5.3999,
+   "top3": 5.341,
    "spy": 4.7247,
-   "equalWeight": 4.4855
+   "equalWeight": 4.2333
   },
   {
    "date": "2022-10-31",
-   "top3": 5.6313,
-   "spy": 4.9873,
-   "equalWeight": 4.7584
+   "top3": 5.6249,
+   "spy": 4.9874,
+   "equalWeight": 4.4967
   },
   {
    "date": "2022-11-30",
-   "top3": 5.3725,
+   "top3": 5.3664,
    "spy": 4.6999,
-   "equalWeight": 4.5296
+   "equalWeight": 4.2672
   },
   {
    "date": "2022-12-30",
-   "top3": 5.442,
+   "top3": 5.455,
    "spy": 5.0486,
-   "equalWeight": 4.8357
+   "equalWeight": 4.5903
   },
   {
    "date": "2023-01-31",
-   "top3": 5.2555,
+   "top3": 5.268,
    "spy": 4.9409,
-   "equalWeight": 4.6978
+   "equalWeight": 4.4657
   },
   {
    "date": "2023-02-28",
-   "top3": 5.4875,
+   "top3": 5.5005,
    "spy": 5.0235,
-   "equalWeight": 4.7004
+   "equalWeight": 4.4658
   },
   {
    "date": "2023-03-31",
-   "top3": 5.4583,
+   "top3": 5.4713,
    "spy": 5.0413,
-   "equalWeight": 4.697
+   "equalWeight": 4.4478
   },
   {
    "date": "2023-04-28",
-   "top3": 5.5949,
+   "top3": 5.6082,
    "spy": 5.0928,
-   "equalWeight": 4.589
+   "equalWeight": 4.358
   },
   {
    "date": "2023-05-31",
-   "top3": 6.0241,
+   "top3": 6.0385,
    "spy": 5.4228,
-   "equalWeight": 4.8937
+   "equalWeight": 4.6577
   },
   {
    "date": "2023-06-30",
-   "top3": 6.2143,
+   "top3": 6.2291,
    "spy": 5.5843,
-   "equalWeight": 5.037
+   "equalWeight": 4.8052
   },
   {
    "date": "2023-07-31",
-   "top3": 6.0725,
+   "top3": 6.087,
    "spy": 5.479,
-   "equalWeight": 4.9265
+   "equalWeight": 4.6865
   },
   {
    "date": "2023-08-31",
-   "top3": 5.8305,
+   "top3": 5.8444,
    "spy": 5.217,
-   "equalWeight": 4.6708
+   "equalWeight": 4.4335
   },
   {
    "date": "2023-09-29",
-   "top3": 5.6097,
+   "top3": 5.6231,
    "spy": 5.0719,
-   "equalWeight": 4.5205
+   "equalWeight": 4.2934
   },
   {
    "date": "2023-10-31",
-   "top3": 5.9834,
+   "top3": 5.9976,
    "spy": 5.5352,
-   "equalWeight": 4.8749
+   "equalWeight": 4.6404
   },
   {
    "date": "2023-11-30",
-   "top3": 6.2021,
+   "top3": 6.2168,
    "spy": 5.7555,
-   "equalWeight": 5.0996
+   "equalWeight": 4.8471
   },
   {
    "date": "2023-12-29",
-   "top3": 6.2221,
+   "top3": 6.2369,
    "spy": 5.8472,
-   "equalWeight": 5.0849
+   "equalWeight": 4.8174
   },
   {
    "date": "2024-01-31",
-   "top3": 6.5543,
+   "top3": 6.57,
    "spy": 6.2101,
-   "equalWeight": 5.3339
+   "equalWeight": 5.0565
   },
   {
    "date": "2024-02-29",
-   "top3": 6.8126,
+   "top3": 6.8289,
    "spy": 6.402,
-   "equalWeight": 5.5256
+   "equalWeight": 5.2488
   },
   {
    "date": "2024-03-28",
-   "top3": 6.718,
+   "top3": 6.734,
    "spy": 6.2428,
-   "equalWeight": 5.4006
+   "equalWeight": 5.1441
   },
   {
    "date": "2024-04-30",
-   "top3": 6.824,
+   "top3": 6.8402,
    "spy": 6.4994,
-   "equalWeight": 5.5268
+   "equalWeight": 5.2715
   },
   {
    "date": "2024-05-31",
-   "top3": 6.7442,
+   "top3": 6.7602,
    "spy": 6.7879,
-   "equalWeight": 5.57
+   "equalWeight": 5.3122
   },
   {
    "date": "2024-06-28",
-   "top3": 6.5864,
+   "top3": 6.6021,
    "spy": 6.7602,
-   "equalWeight": 5.7033
+   "equalWeight": 5.4359
   },
   {
    "date": "2024-07-31",
-   "top3": 6.857,
+   "top3": 6.8733,
    "spy": 6.8527,
-   "equalWeight": 5.8128
+   "equalWeight": 5.5272
   },
   {
    "date": "2024-08-30",
-   "top3": 6.8434,
+   "top3": 6.9878,
    "spy": 6.934,
-   "equalWeight": 5.9377
+   "equalWeight": 5.6698
   },
   {
    "date": "2024-09-30",
-   "top3": 6.7602,
+   "top3": 6.9028,
    "spy": 7.0308,
-   "equalWeight": 5.9171
+   "equalWeight": 5.6689
   },
   {
    "date": "2024-10-31",
-   "top3": 7.4596,
+   "top3": 7.617,
    "spy": 7.4634,
-   "equalWeight": 6.241
+   "equalWeight": 6.0091
   },
   {
    "date": "2024-11-29",
-   "top3": 7.3177,
-   "spy": 7.2838,
-   "equalWeight": 5.8885
+   "top3": 7.472,
+   "spy": 7.2839,
+   "equalWeight": 5.6733
   },
   {
    "date": "2024-12-31",
-   "top3": 7.4646,
+   "top3": 7.6221,
    "spy": 7.4291,
-   "equalWeight": 6.0908
+   "equalWeight": 5.847
   },
   {
    "date": "2025-01-31",
-   "top3": 7.0798,
+   "top3": 7.2291,
    "spy": 7.121,
-   "equalWeight": 5.9758
+   "equalWeight": 5.7203
   },
   {
    "date": "2025-02-28",
-   "top3": 6.8312,
+   "top3": 6.9753,
    "spy": 6.7242,
-   "equalWeight": 5.7932
+   "equalWeight": 5.5371
   },
   {
    "date": "2025-03-31",
-   "top3": 6.4307,
+   "top3": 6.6591,
    "spy": 6.6659,
-   "equalWeight": 5.6742
+   "equalWeight": 5.4331
   },
   {
    "date": "2025-04-30",
-   "top3": 6.5613,
+   "top3": 6.7943,
    "spy": 7.0849,
-   "equalWeight": 5.8943
+   "equalWeight": 5.6952
   },
   {
    "date": "2025-05-30",
-   "top3": 6.8573,
+   "top3": 7.1009,
    "spy": 7.4465,
-   "equalWeight": 6.1121
+   "equalWeight": 5.9064
   },
   {
    "date": "2025-06-30",
-   "top3": 6.9863,
+   "top3": 7.2344,
    "spy": 7.6467,
-   "equalWeight": 6.2154
+   "equalWeight": 6.0188
   },
   {
    "date": "2025-07-31",
-   "top3": 7.0921,
+   "top3": 7.3441,
    "spy": 7.8036,
-   "equalWeight": 6.3702
+   "equalWeight": 6.1514
   },
   {
    "date": "2025-08-29",
-   "top3": 7.4196,
+   "top3": 7.6832,
    "spy": 8.0816,
-   "equalWeight": 6.4911
+   "equalWeight": 6.2691
   },
   {
    "date": "2025-09-30",
-   "top3": 7.5665,
+   "top3": 7.8353,
    "spy": 8.3389,
-   "equalWeight": 6.4918
+   "equalWeight": 6.2483
   },
   {
    "date": "2025-10-31",
-   "top3": 7.6111,
+   "top3": 7.708,
    "spy": 8.3324,
-   "equalWeight": 6.5455
+   "equalWeight": 6.2613
   },
   {
    "date": "2025-11-28",
-   "top3": 7.5209,
+   "top3": 7.7111,
    "spy": 8.4013,
-   "equalWeight": 6.5954
+   "equalWeight": 6.319
   },
   {
    "date": "2025-12-31",
-   "top3": 7.7392,
+   "top3": 8.1257,
    "spy": 8.5675,
-   "equalWeight": 6.8561
+   "equalWeight": 6.5901
   },
   {
    "date": "2026-01-30",
-   "top3": 8.3113,
+   "top3": 8.7264,
    "spy": 8.4234,
-   "equalWeight": 7.0235
+   "equalWeight": 6.7585
   },
   {
    "date": "2026-02-27",
-   "top3": 8.1037,
+   "top3": 8.5084,
    "spy": 7.7812,
-   "equalWeight": 6.5906
+   "equalWeight": 6.3669
   },
   {
    "date": "2026-03-31",
-   "top3": 8.1703,
+   "top3": 8.5783,
    "spy": 8.5987,
-   "equalWeight": 6.9553
+   "equalWeight": 6.7572
   },
   {
    "date": "2026-04-30",
-   "top3": 8.6128,
+   "top3": 9.0429,
    "spy": 9.0758,
-   "equalWeight": 6.9694
+   "equalWeight": 6.7638
   },
   {
    "date": "2026-05-29",
-   "top3": 8.5568,
+   "top3": 8.9841,
    "spy": 8.9824,
-   "equalWeight": 7.0166
+   "equalWeight": 6.7694
   },
   {
    "date": "2026-06-30",
-   "top3": 8.3123,
+   "top3": 8.7274,
    "spy": 8.9213,
-   "equalWeight": 7.0812
+   "equalWeight": 6.8172
   },
   {
    "date": "2026-07-31",
-   "top3": 8.6911,
+   "top3": 9.1672,
    "spy": 9.1604,
-   "equalWeight": 7.1991
+   "equalWeight": 6.9085
   },
   {
    "date": "2026-08-31",
-   "top3": 8.3643,
+   "top3": 8.6305,
    "spy": 9.1302,
-   "equalWeight": 6.9293
+   "equalWeight": 6.6297
   },
   {
    "date": "2026-09-30",
-   "top3": 8.8499,
+   "top3": 8.6117,
    "spy": 9.2108,
-   "equalWeight": 7.2809
+   "equalWeight": 6.9382
   },
   {
    "date": "2026-10-30",
-   "top3": 8.5292,
+   "top3": 8.3063,
    "spy": 9.0076,
-   "equalWeight": 7.279
+   "equalWeight": 6.9515
   }
  ],
  "calls": [
   {
    "date": "2023-11-30",
-   "score": 50.4,
+   "score": 49.4,
    "label": "Bullish",
-   "confidence": 91,
+   "confidence": 90,
    "top3": "XLK,XLF,XLC",
    "spy21": 3.98,
    "spy63": 12.7,
@@ -1471,7 +1471,7 @@
   },
   {
    "date": "2023-12-29",
-   "score": 75.7,
+   "score": 74.1,
    "label": "Bullish",
    "confidence": 100,
    "top3": "XLRE,XLK,XLF",
@@ -1481,7 +1481,7 @@
   },
   {
    "date": "2024-01-31",
-   "score": 65.7,
+   "score": 66.3,
    "label": "Bullish",
    "confidence": 100,
    "top3": "XLF,XLK,XLC",
@@ -1491,7 +1491,7 @@
   },
   {
    "date": "2024-02-29",
-   "score": 78.7,
+   "score": 81.2,
    "label": "Bullish",
    "confidence": 100,
    "top3": "XLI,XLF,XLC",
@@ -1501,9 +1501,9 @@
   },
   {
    "date": "2024-03-28",
-   "score": 58.2,
+   "score": 62.3,
    "label": "Bullish",
-   "confidence": 91,
+   "confidence": 93,
    "top3": "XLE,XLF,XLC",
    "spy21": -2.49,
    "spy63": 4.38,
@@ -1511,9 +1511,9 @@
   },
   {
    "date": "2024-04-30",
-   "score": 26.5,
+   "score": 24.4,
    "label": "Bullish",
-   "confidence": 55,
+   "confidence": 54,
    "top3": "XLE,XLU,XLI",
    "spy21": 4.11,
    "spy63": 10.08,
@@ -1521,9 +1521,9 @@
   },
   {
    "date": "2024-05-31",
-   "score": 33.3,
+   "score": 33.1,
    "label": "Bullish",
-   "confidence": 68,
+   "confidence": 69,
    "top3": "XLU,XLC,XLE",
    "spy21": 4.44,
    "spy63": 7.23,
@@ -1531,9 +1531,9 @@
   },
   {
    "date": "2024-06-28",
-   "score": 26.1,
+   "score": 23.9,
    "label": "Bullish",
-   "confidence": 52,
+   "confidence": 51,
    "top3": "XLK,XLC,XLY",
    "spy21": -0.41,
    "spy63": 5.33,
@@ -1541,9 +1541,9 @@
   },
   {
    "date": "2024-07-31",
-   "score": 42.2,
+   "score": 40.7,
    "label": "Bullish",
-   "confidence": 77,
+   "confidence": 76,
    "top3": "XLRE,XLU,XLF",
    "spy21": 1.37,
    "spy63": 5.94,
@@ -1551,19 +1551,19 @@
   },
   {
    "date": "2024-08-30",
-   "score": 46.1,
+   "score": 47.8,
    "label": "Bullish",
-   "confidence": 80,
-   "top3": "XLRE,XLF,XLV",
+   "confidence": 82,
+   "top3": "XLRE,XLF,XLI",
    "spy21": 1.19,
    "spy63": 7.22,
-   "top3_21": -0.2
+   "top3_21": 1.67
   },
   {
    "date": "2024-09-30",
-   "score": 46.6,
+   "score": 37.4,
    "label": "Bullish",
-   "confidence": 81,
+   "confidence": 66,
    "top3": "XLU,XLRE,XLI",
    "spy21": 1.4,
    "spy63": 2.87,
@@ -1571,9 +1571,9 @@
   },
   {
    "date": "2024-10-31",
-   "score": 55.2,
+   "score": 53.9,
    "label": "Bullish",
-   "confidence": 91,
+   "confidence": 90,
    "top3": "XLF,XLY,XLC",
    "spy21": 6.15,
    "spy63": 6.18,
@@ -1581,7 +1581,7 @@
   },
   {
    "date": "2024-11-29",
-   "score": 82.4,
+   "score": 81.3,
    "label": "Bullish",
    "confidence": 100,
    "top3": "XLY,XLF,XLC",
@@ -1591,9 +1591,9 @@
   },
   {
    "date": "2024-12-31",
-   "score": 42.0,
+   "score": 43.1,
    "label": "Bullish",
-   "confidence": 74,
+   "confidence": 76,
    "top3": "XLY,XLC,XLK",
    "spy21": 1.99,
    "spy63": -8.15,
@@ -1601,9 +1601,9 @@
   },
   {
    "date": "2025-01-31",
-   "score": 54.6,
+   "score": 55.6,
    "label": "Bullish",
-   "confidence": 86,
+   "confidence": 87,
    "top3": "XLY,XLC,XLF",
    "spy21": -4.15,
    "spy63": -5.54,
@@ -1611,9 +1611,9 @@
   },
   {
    "date": "2025-02-28",
-   "score": -1.9,
+   "score": 2.6,
    "label": "Neutral",
-   "confidence": 78,
+   "confidence": 75,
    "top3": "XLC,XLP,XLF",
    "spy21": -5.57,
    "spy63": -0.51,
@@ -1621,19 +1621,19 @@
   },
   {
    "date": "2025-03-31",
-   "score": -48.2,
+   "score": -45.9,
    "label": "Bearish",
-   "confidence": 80,
-   "top3": "XLE,XLU,XLV",
+   "confidence": 76,
+   "top3": "XLE,XLU,XLP",
    "spy21": -0.87,
    "spy63": 10.74,
-   "top3_21": -5.86
+   "top3_21": -4.53
   },
   {
    "date": "2025-04-30",
-   "score": -56.5,
+   "score": -53.4,
    "label": "Bearish",
-   "confidence": 87,
+   "confidence": 85,
    "top3": "XLP,XLU,XLRE",
    "spy21": 6.28,
    "spy63": 14.32,
@@ -1641,9 +1641,9 @@
   },
   {
    "date": "2025-05-30",
-   "score": 22.9,
-   "label": "Bullish",
-   "confidence": 66,
+   "score": 12.3,
+   "label": "Neutral",
+   "confidence": 55,
    "top3": "XLI,XLU,XLK",
    "spy21": 5.1,
    "spy63": 9.77,
@@ -1651,7 +1651,7 @@
   },
   {
    "date": "2025-06-30",
-   "score": 72.2,
+   "score": 67.4,
    "label": "Bullish",
    "confidence": 100,
    "top3": "XLK,XLC,XLI",
@@ -1661,9 +1661,9 @@
   },
   {
    "date": "2025-07-31",
-   "score": 70.4,
+   "score": 68.6,
    "label": "Bullish",
-   "confidence": 91,
+   "confidence": 100,
    "top3": "XLK,XLI,XLY",
    "spy21": 2.05,
    "spy63": 9.05,
@@ -1671,7 +1671,7 @@
   },
   {
    "date": "2025-08-29",
-   "score": 62.9,
+   "score": 64.5,
    "label": "Bullish",
    "confidence": 100,
    "top3": "XLK,XLE,XLC",
@@ -1681,7 +1681,7 @@
   },
   {
    "date": "2025-09-30",
-   "score": 52.3,
+   "score": 52.8,
    "label": "Bullish",
    "confidence": 93,
    "top3": "XLK,XLC,XLY",
@@ -1691,39 +1691,39 @@
   },
   {
    "date": "2025-10-31",
-   "score": 32.5,
+   "score": 42.6,
    "label": "Bullish",
-   "confidence": 51,
-   "top3": "XLK,XLY,XLV",
+   "confidence": 68,
+   "top3": "XLK,XLY,XLC",
    "spy21": -0.08,
    "spy63": 1.39,
-   "top3_21": 0.59
+   "top3_21": -1.62
   },
   {
    "date": "2025-11-28",
-   "score": 13.5,
+   "score": 16.8,
    "label": "Neutral",
-   "confidence": 34,
-   "top3": "XLV,XLU,XLK",
+   "confidence": 27,
+   "top3": "XLU,XLK,XLC",
    "spy21": 0.83,
    "spy63": -0.15,
-   "top3_21": -1.18
+   "top3_21": 0.04
   },
   {
    "date": "2025-12-31",
-   "score": 30.0,
+   "score": 41.2,
    "label": "Bullish",
-   "confidence": 65,
-   "top3": "XLV,XLF,XLB",
+   "confidence": 83,
+   "top3": "XLF,XLB,XLI",
    "spy21": 1.98,
    "spy63": -3.56,
-   "top3_21": 2.9
+   "top3_21": 5.38
   },
   {
    "date": "2026-01-30",
-   "score": 50.2,
+   "score": 57.1,
    "label": "Bullish",
-   "confidence": 91,
+   "confidence": 97,
    "top3": "XLE,XLB,XLI",
    "spy21": -1.68,
    "spy63": 4.43,
@@ -1731,9 +1731,9 @@
   },
   {
    "date": "2026-02-27",
-   "score": 25.8,
-   "label": "Bullish",
-   "confidence": 54,
+   "score": 19.2,
+   "label": "Neutral",
+   "confidence": 16,
    "top3": "XLE,XLB,XLI",
    "spy21": -7.62,
    "spy63": 10.58,
@@ -1741,9 +1741,9 @@
   },
   {
    "date": "2026-03-31",
-   "score": -34.3,
+   "score": -33.1,
    "label": "Bearish",
-   "confidence": 60,
+   "confidence": 57,
    "top3": "XLE,XLU,XLB",
    "spy21": 10.51,
    "spy63": 14.97,
@@ -1751,9 +1751,9 @@
   },
   {
    "date": "2026-04-30",
-   "score": 39.3,
+   "score": 30.5,
    "label": "Bullish",
-   "confidence": 74,
+   "confidence": 66,
    "top3": "XLK,XLE,XLRE",
    "spy21": 5.55,
    "spy63": 4.22,
@@ -1761,7 +1761,7 @@
   },
   {
    "date": "2026-05-29",
-   "score": 68.8,
+   "score": 67.3,
    "label": "Bullish",
    "confidence": 91,
    "top3": "XLK,XLY,XLRE",
@@ -1771,9 +1771,9 @@
   },
   {
    "date": "2026-06-30",
-   "score": 59.2,
+   "score": 60.2,
    "label": "Bullish",
-   "confidence": 90,
+   "confidence": 91,
    "top3": "XLK,XLI,XLRE",
    "spy21": -0.68,
    "spy63": 2.59,
@@ -1781,43 +1781,43 @@
   },
   {
    "date": "2026-07-31",
-   "score": 43.7,
+   "score": 57.3,
    "label": "Bullish",
-   "confidence": 78,
-   "top3": "XLF,XLV,XLE",
+   "confidence": 98,
+   "top3": "XLF,XLE,XLK",
    "spy21": 2.68,
    "spy63": 3.24,
-   "top3_21": 4.56
+   "top3_21": 5.04
   },
   {
    "date": "2026-08-31",
-   "score": 46.3,
+   "score": 62.0,
    "label": "Bullish",
-   "confidence": 80,
-   "top3": "XLV,XLF,XLE",
+   "confidence": 100,
+   "top3": "XLE,XLF,XLB",
    "spy21": -0.33,
    "spy63": -4.21,
-   "top3_21": -3.76
+   "top3_21": -5.85
   },
   {
    "date": "2026-09-30",
-   "score": 16.4,
-   "label": "Neutral",
-   "confidence": 17,
-   "top3": "XLE,XLK,XLV",
+   "score": 30.8,
+   "label": "Bullish",
+   "confidence": 64,
+   "top3": "XLE,XLK,XLC",
    "spy21": 0.88,
    "spy63": null,
-   "top3_21": 5.81
+   "top3_21": -0.22
   },
   {
    "date": "2026-10-30",
-   "score": -2.4,
+   "score": 1.5,
    "label": "Neutral",
-   "confidence": 65,
-   "top3": "XLE,XLV,XLP",
+   "confidence": 69,
+   "top3": "XLE,XLP,XLB",
    "spy21": -2.21,
    "spy63": null,
-   "top3_21": -3.62
+   "top3_21": -3.55
   }
  ],
  "notes": [
