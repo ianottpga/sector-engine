@@ -38,3 +38,4 @@ date,score,label,confidence,top3,spy_close
 2026-12-23,-17.0,Neutral,17,"XLRE,XLU,XLP",734.44
 2026-12-24,-6.5,Neutral,55,"XLRE,XLU,XLC",740.23
 2026-12-28,-6.0,Neutral,56,"XLRE,XLU,XLP",738.58
+2026-12-29,-4.7,Neutral,51,"XLRE,XLU,XLP",736.27

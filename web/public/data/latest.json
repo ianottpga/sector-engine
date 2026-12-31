@@ -1,59 +1,59 @@
 {
- "asOf": "2026-12-28",
+ "asOf": "2026-12-29",
  "bias": {
-  "score": -6.0,
+  "score": -4.7,
   "label": "Neutral",
-  "confidence": 56,
-  "agreement": 0.4,
+  "confidence": 51,
+  "agreement": 0.2,
   "factors": [
    {
     "key": "trend",
-    "reading": -0.34,
+    "reading": -0.384,
     "weight": 0.2,
-    "contribution": -6.8,
-    "detail": "SPY +0.7% vs 200-day; 50-day slope -2.6%/mo"
+    "contribution": -7.7,
+    "detail": "SPY +0.4% vs 200-day; 50-day slope -2.6%/mo"
    },
    {
     "key": "momentum",
-    "reading": 0.03,
+    "reading": -0.127,
     "weight": 0.15,
-    "contribution": 0.5,
-    "detail": "SPY +3.4% (21d), -3.2% (63d)"
+    "contribution": -1.9,
+    "detail": "SPY +1.4% (21d), -3.3% (63d)"
    },
    {
     "key": "breadth",
-    "reading": 0.632,
+    "reading": 0.753,
     "weight": 0.2,
-    "contribution": 12.6,
-    "detail": "55% of sectors above 50-day, 91% up over 63d; RSP vs SPY +7.4%"
+    "contribution": 15.1,
+    "detail": "73% of sectors above 50-day, 91% up over 63d; RSP vs SPY +7.5%"
    },
    {
     "key": "risk_appetite",
-    "reading": -0.66,
+    "reading": -0.631,
     "weight": 0.15,
-    "contribution": -9.9,
-    "detail": "Cyclicals minus defensives -3.2% (63d)"
+    "contribution": -9.5,
+    "detail": "Cyclicals minus defensives -3.0% (63d)"
    },
    {
     "key": "volatility",
-    "reading": 0.811,
+    "reading": 0.806,
     "weight": 0.1,
     "contribution": 8.1,
-    "detail": "VIX 15.4; VIX3M/VIX 1.18"
+    "detail": "VIX 15.6; VIX3M/VIX 1.19"
    },
    {
     "key": "credit",
-    "reading": -0.72,
+    "reading": -0.645,
     "weight": 0.15,
-    "contribution": -10.8,
-    "detail": "HYG/IEF -2.3% (63d)"
+    "contribution": -9.7,
+    "detail": "HYG/IEF -1.9% (63d)"
    },
    {
     "key": "financial_conditions",
-    "reading": 0.062,
+    "reading": 0.185,
     "weight": 0.05,
-    "contribution": 0.3,
-    "detail": "NFCI -0.44, 13-week change +0.08"
+    "contribution": 0.9,
+    "detail": "NFCI -0.46, 13-week change +0.05"
    }
   ],
   "calibrated": {
@@ -65,17 +65,17 @@
  },
  "benchmark": {
   "ticker": "SPY",
-  "ret30": 3.39,
-  "ret90": -3.22,
+  "ret30": 1.42,
+  "ret90": -3.34,
   "levels": {
-   "last": 738.58,
-   "atr14": 11.39,
-   "sma20": 721.33,
-   "sma50": 735.83,
-   "sma200": 733.25,
-   "pivot": 721.52,
-   "r1": 757.52,
-   "s1": 702.58,
+   "last": 736.27,
+   "atr14": 11.22,
+   "sma20": 721.61,
+   "sma50": 735.34,
+   "sma200": 733.66,
+   "pivot": 720.75,
+   "r1": 755.98,
+   "s1": 701.04,
    "high63": 779.08,
    "low63": 684.52
   }
@@ -85,16 +85,16 @@
    "ticker": "XLRE",
    "name": "Real Estate",
    "group": "Cyclical",
-   "ret30": 4.01,
-   "ret90": 10.33,
-   "vsSpy30": 0.62,
-   "vsSpy90": 13.54,
-   "composite": 8.374,
-   "volatility": 15.8,
-   "riskAdjusted": 3.43,
+   "ret30": 2.64,
+   "ret90": 9.6,
+   "vsSpy30": 1.22,
+   "vsSpy90": 12.94,
+   "composite": 8.25,
+   "volatility": 15.9,
+   "riskAdjusted": 3.26,
    "trend": 1.0,
-   "regimeFit": -0.06,
-   "score": 0.962,
+   "regimeFit": -0.05,
+   "score": 0.898,
    "quadrant": "Leading",
    "rank": 1
   },
@@ -102,16 +102,16 @@
    "ticker": "XLU",
    "name": "Utilities",
    "group": "Defensive",
-   "ret30": 0.87,
-   "ret90": 12.07,
-   "vsSpy30": -2.52,
-   "vsSpy90": 15.29,
-   "composite": 8.164,
-   "volatility": 15.5,
-   "riskAdjusted": 3.95,
+   "ret30": 0.5,
+   "ret90": 10.67,
+   "vsSpy30": -0.92,
+   "vsSpy90": 14.01,
+   "composite": 8.039,
+   "volatility": 15.4,
+   "riskAdjusted": 3.65,
    "trend": 0.0,
-   "regimeFit": 0.06,
-   "score": 0.842,
+   "regimeFit": 0.05,
+   "score": 0.756,
    "quadrant": "Weakening",
    "rank": 2
   },
@@ -119,16 +119,16 @@
    "ticker": "XLP",
    "name": "Consumer Staples",
    "group": "Defensive",
-   "ret30": -2.28,
-   "ret90": 9.62,
-   "vsSpy30": -5.67,
-   "vsSpy90": 12.83,
-   "composite": 5.43,
-   "volatility": 18.4,
-   "riskAdjusted": 2.79,
+   "ret30": -2.74,
+   "ret90": 10.13,
+   "vsSpy30": -4.16,
+   "vsSpy90": 13.47,
+   "composite": 6.418,
+   "volatility": 18.3,
+   "riskAdjusted": 2.94,
    "trend": 1.0,
-   "regimeFit": 0.06,
-   "score": 0.542,
+   "regimeFit": 0.05,
+   "score": 0.651,
    "quadrant": "Weakening",
    "rank": 3
   },
@@ -136,118 +136,118 @@
    "ticker": "XLY",
    "name": "Consumer Discretionary",
    "group": "Cyclical",
-   "ret30": 1.1,
-   "ret90": 8.98,
-   "vsSpy30": -2.29,
-   "vsSpy90": 12.19,
-   "composite": 6.401,
-   "volatility": 23.0,
-   "riskAdjusted": 2.12,
+   "ret30": -1.06,
+   "ret90": 8.74,
+   "vsSpy30": -2.48,
+   "vsSpy90": 12.08,
+   "composite": 6.257,
+   "volatility": 23.1,
+   "riskAdjusted": 2.1,
    "trend": 1.0,
-   "regimeFit": -0.06,
-   "score": 0.529,
+   "regimeFit": -0.05,
+   "score": 0.478,
    "quadrant": "Weakening",
    "rank": 4
-  },
-  {
-   "ticker": "XLC",
-   "name": "Communication Services",
-   "group": "Sensitive",
-   "ret30": 11.39,
-   "ret90": 5.58,
-   "vsSpy30": 8.0,
-   "vsSpy90": 8.79,
-   "composite": 8.475,
-   "volatility": 22.9,
-   "riskAdjusted": 1.54,
-   "trend": 0.0,
-   "regimeFit": -0.04,
-   "score": 0.494,
-   "quadrant": "Leading",
-   "rank": 5
   },
   {
    "ticker": "XLV",
    "name": "Health Care",
    "group": "Defensive",
-   "ret30": -0.87,
-   "ret90": 6.32,
-   "vsSpy30": -4.26,
-   "vsSpy90": 9.53,
-   "composite": 4.016,
-   "volatility": 19.7,
-   "riskAdjusted": 1.94,
-   "trend": 0.0,
-   "regimeFit": 0.06,
-   "score": 0.045,
+   "ret30": -0.95,
+   "ret90": 6.86,
+   "vsSpy30": -2.38,
+   "vsSpy90": 10.2,
+   "composite": 5.17,
+   "volatility": 19.6,
+   "riskAdjusted": 2.08,
+   "trend": 1.0,
+   "regimeFit": 0.05,
+   "score": 0.366,
    "quadrant": "Weakening",
-   "rank": 6
+   "rank": 5
   },
   {
-   "ticker": "XLF",
-   "name": "Financials",
-   "group": "Cyclical",
-   "ret30": -0.55,
-   "ret90": 3.71,
-   "vsSpy30": -3.94,
-   "vsSpy90": 6.92,
-   "composite": 2.576,
-   "volatility": 18.4,
-   "riskAdjusted": 1.51,
-   "trend": 0.0,
-   "regimeFit": -0.06,
-   "score": -0.219,
-   "quadrant": "Weakening",
-   "rank": 7
-  },
-  {
-   "ticker": "XLI",
-   "name": "Industrials",
+   "ticker": "XLC",
+   "name": "Communication Services",
    "group": "Sensitive",
-   "ret30": 4.46,
-   "ret90": 0.85,
-   "vsSpy30": 1.07,
-   "vsSpy90": 4.07,
-   "composite": 2.87,
-   "volatility": 23.3,
-   "riskAdjusted": 0.7,
+   "ret30": 8.3,
+   "ret90": 4.42,
+   "vsSpy30": 6.88,
+   "vsSpy90": 7.76,
+   "composite": 7.406,
+   "volatility": 22.9,
+   "riskAdjusted": 1.35,
    "trend": 0.0,
    "regimeFit": -0.04,
-   "score": -0.302,
+   "score": 0.3,
    "quadrant": "Leading",
-   "rank": 8
+   "rank": 6
   },
   {
    "ticker": "XLE",
    "name": "Energy",
    "group": "Sensitive",
-   "ret30": 2.98,
-   "ret90": 0.99,
-   "vsSpy30": -0.41,
-   "vsSpy90": 4.21,
-   "composite": 2.361,
-   "volatility": 26.7,
+   "ret30": 3.02,
+   "ret90": 3.24,
+   "vsSpy30": 1.6,
+   "vsSpy90": 6.58,
+   "composite": 4.584,
+   "volatility": 26.8,
+   "riskAdjusted": 0.98,
+   "trend": 1.0,
+   "regimeFit": -0.04,
+   "score": 0.105,
+   "quadrant": "Leading",
+   "rank": 7
+  },
+  {
+   "ticker": "XLF",
+   "name": "Financials",
+   "group": "Cyclical",
+   "ret30": -1.7,
+   "ret90": 4.03,
+   "vsSpy30": -3.12,
+   "vsSpy90": 7.37,
+   "composite": 3.175,
+   "volatility": 18.4,
+   "riskAdjusted": 1.61,
+   "trend": 0.0,
+   "regimeFit": -0.05,
+   "score": -0.167,
+   "quadrant": "Weakening",
+   "rank": 8
+  },
+  {
+   "ticker": "XLI",
+   "name": "Industrials",
+   "group": "Sensitive",
+   "ret30": 2.49,
+   "ret90": 0.33,
+   "vsSpy30": 1.07,
+   "vsSpy90": 3.67,
+   "composite": 2.631,
+   "volatility": 23.3,
    "riskAdjusted": 0.63,
    "trend": 0.0,
    "regimeFit": -0.04,
-   "score": -0.373,
-   "quadrant": "Weakening",
+   "score": -0.384,
+   "quadrant": "Leading",
    "rank": 9
   },
   {
    "ticker": "XLB",
    "name": "Materials",
    "group": "Cyclical",
-   "ret30": -1.81,
-   "ret90": 1.64,
-   "vsSpy30": -5.2,
-   "vsSpy90": 4.86,
-   "composite": 0.834,
+   "ret30": -3.37,
+   "ret90": 2.63,
+   "vsSpy30": -4.79,
+   "vsSpy90": 5.97,
+   "composite": 1.668,
    "volatility": 21.0,
-   "riskAdjusted": 0.92,
+   "riskAdjusted": 1.14,
    "trend": 0.0,
-   "regimeFit": -0.06,
-   "score": -0.515,
+   "regimeFit": -0.05,
+   "score": -0.42,
    "quadrant": "Weakening",
    "rank": 10
   },
@@ -255,16 +255,16 @@
    "ticker": "XLK",
    "name": "Technology",
    "group": "Sensitive",
-   "ret30": 7.58,
-   "ret90": -13.85,
-   "vsSpy30": 4.19,
-   "vsSpy90": -10.63,
-   "composite": -4.703,
+   "ret30": 4.0,
+   "ret90": -14.37,
+   "vsSpy30": 2.58,
+   "vsSpy90": -11.03,
+   "composite": -5.586,
    "volatility": 42.9,
-   "riskAdjusted": -0.99,
+   "riskAdjusted": -1.03,
    "trend": -1.0,
    "regimeFit": -0.04,
-   "score": -1.66,
+   "score": -1.824,
    "quadrant": "Improving",
    "rank": 11
   }
@@ -275,25 +275,25 @@
     "ticker": "XLRE",
     "name": "Real Estate",
     "side": "Long",
-    "why": "Rank #1, leading, +13.5% vs SPY over 90d",
-    "score": 0.962,
+    "why": "Rank #1, leading, +12.9% vs SPY over 90d",
+    "score": 0.898,
     "quadrant": "Leading",
     "entry": [
-     44.63,
-     45.18
+     44.32,
+     44.87
     ],
-    "stop": 44.08,
-    "target": 46.83,
+    "stop": 43.77,
+    "target": 46.52,
     "rewardRisk": 1.5,
     "levels": {
-     "last": 45.18,
+     "last": 44.87,
      "atr14": 0.55,
-     "sma20": 43.74,
-     "sma50": 43.27,
-     "sma200": 42.85,
-     "pivot": 44.39,
-     "r1": 46.07,
-     "s1": 43.5,
+     "sma20": 43.82,
+     "sma50": 43.34,
+     "sma200": 42.87,
+     "pivot": 44.29,
+     "r1": 45.87,
+     "s1": 43.29,
      "high63": 45.29,
      "low63": 39.9
     }
@@ -302,52 +302,52 @@
     "ticker": "XLU",
     "name": "Utilities",
     "side": "Long",
-    "why": "Rank #2, weakening, +15.3% vs SPY over 90d",
-    "score": 0.842,
+    "why": "Rank #2, weakening, +14.0% vs SPY over 90d",
+    "score": 0.756,
     "quadrant": "Weakening",
     "entry": [
      43.03,
-     43.63
+     43.59
     ],
     "stop": 42.43,
-    "target": 45.43,
+    "target": 45.33,
     "rewardRisk": 1.5,
     "levels": {
-     "last": 43.63,
-     "atr14": 0.6,
-     "sma20": 43.02,
-     "sma50": 42.89,
-     "sma200": 43.32,
-     "pivot": 43.17,
-     "r1": 45.01,
-     "s1": 41.79,
+     "last": 43.59,
+     "atr14": 0.58,
+     "sma20": 43.03,
+     "sma50": 42.92,
+     "sma200": 43.31,
+     "pivot": 43.15,
+     "r1": 44.98,
+     "s1": 41.77,
      "high63": 44.54,
-     "low63": 38.71
+     "low63": 38.78
     }
    },
    {
     "ticker": "XLP",
     "name": "Consumer Staples",
     "side": "Long",
-    "why": "Rank #3, weakening, +12.8% vs SPY over 90d",
-    "score": 0.542,
+    "why": "Rank #3, weakening, +13.5% vs SPY over 90d",
+    "score": 0.651,
     "quadrant": "Weakening",
     "entry": [
-     89.15,
-     89.29
+     89.09,
+     89.24
     ],
-    "stop": 86.89,
-    "target": 92.89,
+    "stop": 86.84,
+    "target": 92.84,
     "rewardRisk": 1.5,
     "levels": {
-     "last": 89.29,
+     "last": 89.24,
      "atr14": 1.2,
-     "sma20": 89.15,
-     "sma50": 89.12,
-     "sma200": 83.94,
-     "pivot": 89.39,
-     "r1": 92.71,
-     "s1": 85.96,
+     "sma20": 89.09,
+     "sma50": 89.17,
+     "sma200": 83.97,
+     "pivot": 89.37,
+     "r1": 92.68,
+     "s1": 85.93,
      "high63": 92.81,
      "low63": 79.3
     }
@@ -358,26 +358,26 @@
    "name": "Utilities",
    "side": "Long",
    "why": "Neutral regime: hold the strongest defensive sector to balance the longs",
-   "score": 0.842,
+   "score": 0.756,
    "quadrant": "Weakening",
    "entry": [
     43.03,
-    43.63
+    43.59
    ],
    "stop": 42.43,
-   "target": 45.43,
+   "target": 45.33,
    "rewardRisk": 1.5,
    "levels": {
-    "last": 43.63,
-    "atr14": 0.6,
-    "sma20": 43.02,
-    "sma50": 42.89,
-    "sma200": 43.32,
-    "pivot": 43.17,
-    "r1": 45.01,
-    "s1": 41.79,
+    "last": 43.59,
+    "atr14": 0.58,
+    "sma20": 43.03,
+    "sma50": 42.92,
+    "sma200": 43.31,
+    "pivot": 43.15,
+    "r1": 44.98,
+    "s1": 41.77,
     "high63": 44.54,
-    "low63": 38.71
+    "low63": 38.78
    }
   }
  },
@@ -389,13 +389,8 @@
  },
  "biasHistory": [
   {
-   "date": "2026-06-30",
-   "score": 59.4,
-   "spy": 742.5
-  },
-  {
    "date": "2026-07-01",
-   "score": 58.6,
+   "score": 58.5,
    "spy": 741.5
   },
   {
@@ -480,7 +475,7 @@
   },
   {
    "date": "2026-07-27",
-   "score": 38.0,
+   "score": 37.9,
    "spy": 734.86
   },
   {
@@ -495,7 +490,7 @@
   },
   {
    "date": "2026-07-30",
-   "score": 39.0,
+   "score": 38.9,
    "spy": 737.45
   },
   {
@@ -510,12 +505,12 @@
   },
   {
    "date": "2026-08-04",
-   "score": 61.8,
+   "score": 61.7,
    "spy": 766.92
   },
   {
    "date": "2026-08-05",
-   "score": 61.7,
+   "score": 61.6,
    "spy": 765.39
   },
   {
@@ -560,7 +555,7 @@
   },
   {
    "date": "2026-08-18",
-   "score": 51.7,
+   "score": 51.6,
    "spy": 763.06
   },
   {
@@ -705,12 +700,12 @@
   },
   {
    "date": "2026-09-29",
-   "score": 23.3,
+   "score": 23.4,
    "spy": 761.72
   },
   {
    "date": "2026-09-30",
-   "score": 18.0,
+   "score": 18.1,
    "spy": 760.15
   },
   {
@@ -795,7 +790,7 @@
   },
   {
    "date": "2026-10-23",
-   "score": 4.3,
+   "score": 4.4,
    "spy": 757.5
   },
   {
@@ -805,7 +800,7 @@
   },
   {
    "date": "2026-10-27",
-   "score": 19.5,
+   "score": 19.6,
    "spy": 767.16
   },
   {
@@ -840,7 +835,7 @@
   },
   {
    "date": "2026-11-05",
-   "score": -31.1,
+   "score": -31.2,
    "spy": 730.62
   },
   {
@@ -940,7 +935,7 @@
   },
   {
    "date": "2026-12-04",
-   "score": -30.5,
+   "score": -30.4,
    "spy": 725.71
   },
   {
@@ -990,12 +985,12 @@
   },
   {
    "date": "2026-12-18",
-   "score": -31.4,
+   "score": -31.3,
    "spy": 727.39
   },
   {
    "date": "2026-12-21",
-   "score": -18.1,
+   "score": -18.0,
    "spy": 731.48
   },
   {
@@ -1005,25 +1000,38 @@
   },
   {
    "date": "2026-12-23",
-   "score": -15.1,
+   "score": -15.0,
    "spy": 734.44
   },
   {
    "date": "2026-12-24",
-   "score": -6.7,
+   "score": -6.6,
    "spy": 740.23
   },
   {
    "date": "2026-12-28",
-   "score": -6.0,
+   "score": -5.9,
    "spy": 738.58
+  },
+  {
+   "date": "2026-12-29",
+   "score": -5.2,
+   "spy": 736.27
   }
  ],
  "track": {
-  "daysLogged": 39,
-  "gradedCalls21": 9,
-  "hitRate21": 44.4,
+  "daysLogged": 40,
+  "gradedCalls21": 10,
+  "hitRate21": 40.0,
   "recent": [
+   {
+    "date": "2026-12-29",
+    "score": -4.7,
+    "label": "Neutral",
+    "top3": "XLRE,XLU,XLP",
+    "spy21": null,
+    "spy63": null
+   },
    {
     "date": "2026-12-28",
     "score": -6.0,
@@ -1181,7 +1189,7 @@
     "score": -38.6,
     "label": "Bearish",
     "top3": "XLP,XLV,XLU",
-    "spy21": null,
+    "spy21": 1.42,
     "spy63": null
    },
    {
@@ -1255,18 +1263,10 @@
     "top3": "XLV,XLP,XLF",
     "spy21": -8.72,
     "spy63": null
-   },
-   {
-    "date": "2026-11-12",
-    "score": -1.6,
-    "label": "Neutral",
-    "top3": "XLV,XLP,XLF",
-    "spy21": -7.88,
-    "spy63": null
    }
   ]
  },
- "generatedAt": "2026-12-30T02:15:53+00:00",
+ "generatedAt": "2026-12-31T01:58:27+00:00",
  "sample": false,
  "universe": {
   "XLK": {
